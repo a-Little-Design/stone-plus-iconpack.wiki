@@ -2,7 +2,7 @@ Welcome to this Wiki page.
 
 Please read the original [Blueprint](https://github.com/jahirfiquitiva/Blueprint) Wiki page.
 
-[Click Here](https://github.com/jahirfiquitiva/Blueprint/wiki).
+[Click Here](https://github.com/jahirfiquitiva/Blueprint).
 
 
 You can find the ways to create an icon pack.
